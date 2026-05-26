@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Przykładowa strona internetowa zaprojektowana zgodnie z zasadami dostępności i projektowania przyjaznego osobom w spektrum autyzmu.">
+  <title>Spokojna Przestrzeń — Strona przyjazna autyzmowi</title>
+  <link rel="stylesheet" href="style-dobra.css">
+</head>
+<body>
+
+  <!-- Pasek postępu czytania -->
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Skip link — umożliwia pominięcie nawigacji -->
+  <a href="#main-content" class="skip-link" id="skip-link">Przejdź do treści głównej</a>
+
+  <!-- Nagłówek strony -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="dobra.html" class="site-logo" id="site-logo" aria-label="Spokojna Przestrzeń — strona główna">
+        <span class="logo-icon" aria-hidden="true">🌿</span>
+        <span>Spokojna Przestrzeń</span>
+      </a>
+      <nav class="main-nav" aria-label="Nawigacja główna" id="main-nav">
+        <a href="#o-nas" aria-current="page" id="nav-about">O nas</a>
+        <a href="#zasady" id="nav-rules">Zasady</a>
+        <a href="#porady" id="nav-tips">Porady</a>
+        <a href="#kontakt" id="nav-contact">Kontakt</a>
+        <a href="index.html" id="nav-home">🏠 Strona główna</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Główna treść strony -->
+  <main class="main-content" id="main-content" role="main">
+
+    <!-- Sekcja Hero -->
+    <section class="hero content-section" aria-labelledby="hero-heading">
+      <div class="breadcrumbs" aria-label="Ścieżka nawigacji">
+        <a href="index.html">Strona główna</a>
+        <span class="separator" aria-hidden="true">›</span>
+        <span>Spokojna Przestrzeń</span>
+      </div>
+
+      <h1 id="hero-heading">Witaj w Spokojnej Przestrzeni</h1>
+      <p class="lead-text">
+        Ta strona została zaprojektowana tak, aby każdy mógł z niej korzystać w komfortowy sposób.
+        Stosujemy spokojne kolory, przejrzysty układ i prosty język.
+      </p>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
+        <a href="#zasady" class="btn" id="btn-learn-more">
+          <span aria-hidden="true">📖</span>
+          Poznaj zasady
+        </a>
+        <a href="#kontakt" class="btn btn-outline" id="btn-contact">
+          <span aria-hidden="true">✉️</span>
+          Napisz do nas
+        </a>
+      </div>
+    </section>
+
+    <!-- Sekcja: O nas -->
+    <section class="content-section" id="o-nas" aria-labelledby="about-heading">
+      <h2 id="about-heading">O naszym podejściu</h2>
+
+      <div class="profile-section">
+        <div class="profile-avatar" aria-hidden="true">🧑‍💻</div>
+        <div>
+          <p>
+            Jesteśmy zespołem projektantów, którzy wierzą, że internet powinien być miejscem
+            dostępnym dla każdego. Tworzymy strony, które nie przytłaczają, nie rozpraszają
+            i nie wykluczają.
+          </p>
+          <span class="badge">
+            <span aria-hidden="true">✅</span>
+            Dostępność przede wszystkim
+          </span>
+        </div>
+      </div>
+
+      <div class="highlight-box" role="note">
+        <p>
+          <strong>Czy wiesz?</strong> Około 1 na 100 osób na świecie jest w spektrum autyzmu.
+          Dobrze zaprojektowana strona pomaga nie tylko im, ale wszystkim użytkownikom.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <div class="info-card" id="card-colors">
+          <span class="info-card-icon" aria-hidden="true">🎨</span>
+          <h3>Spokojne kolory</h3>
+          <p>Używamy stonowanej palety barw, która nie męczy oczu i pozwala skupić się na treści.</p>
+        </div>
+        <div class="info-card" id="card-layout">
+          <span class="info-card-icon" aria-hidden="true">📐</span>
+          <h3>Przejrzysty układ</h3>
+          <p>Treść jest ułożona logicznie, z dużymi odstępami i wyraźną hierarchią nagłówków.</p>
+        </div>
+        <div class="info-card" id="card-language">
+          <span class="info-card-icon" aria-hidden="true">💬</span>
+          <h3>Prosty język</h3>
+          <p>Piszemy jasno i konkretnie, unikając żargonu, metafor i niejednoznacznych sformułowań.</p>
+        </div>
+        <div class="info-card" id="card-nav">
+          <span class="info-card-icon" aria-hidden="true">🧭</span>
+          <h3>Przewidywalna nawigacja</h3>
+          <p>Menu jest zawsze w tym samym miejscu, a linki jasno informują, dokąd prowadzą.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja: Zasady projektowania -->
+    <section class="content-section" id="zasady" aria-labelledby="rules-heading">
+      <h2 id="rules-heading">Zasady, które stosujemy</h2>
+      <p>
+        Oto najważniejsze zasady projektowania, dzięki którym ta strona jest przyjazna i dostępna.
+        Każda z nich ma konkretny cel i wpływa na komfort użytkownika.
+      </p>
+
+      <!-- Accordion — rozwijane sekcje -->
+      <div class="accordion" id="accordion-rules" role="region" aria-label="Szczegóły zasad projektowania">
+
+        <div class="accordion-item" id="accordion-1">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-content-1" id="acc-trigger-1">
+            <span>🎨 Spokojne, stonowane kolory</span>
+            <span class="arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="accordion-content" id="acc-content-1" role="region" aria-labelledby="acc-trigger-1">
+            <div class="accordion-content-inner">
+              <p>
+                Jaskrawe, nasycone kolory mogą powodować dyskomfort sensoryczny. Stosujemy stonowaną
+                paletę opartą na ciepłych szarościach i przygaszonym zieleniu. Kontrast tekstu do tła
+                spełnia wymagania WCAG AA (minimum 4.5:1 dla tekstu).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="accordion-2">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-content-2" id="acc-trigger-2">
+            <span>📝 Czytelna typografia</span>
+            <span class="arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="accordion-content" id="acc-content-2" role="region" aria-labelledby="acc-trigger-2">
+            <div class="accordion-content-inner">
+              <p>
+                Używamy fontów Lexend i Atkinson Hyperlegible — zaprojektowanych specjalnie
+                z myślą o czytelności. Duży rozmiar tekstu (18px bazowy), interlinia 1.8
+                i ograniczona długość linii (65 znaków) ułatwiają czytanie.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="accordion-3">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-content-3" id="acc-trigger-3">
+            <span>🚫 Brak migających elementów</span>
+            <span class="arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="accordion-content" id="acc-content-3" role="region" aria-labelledby="acc-trigger-3">
+            <div class="accordion-content-inner">
+              <p>
+                Miganie, błyskanie i gwałtowne animacje mogą wywoływać przeciążenie sensoryczne,
+                a w skrajnych przypadkach ataki epilepsji. Na tej stronie nie ma żadnych migających
+                elementów. Animacje są łagodne i wyłączają się, gdy użytkownik włączy w systemie
+                opcję „Ogranicz ruch" (prefers-reduced-motion).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="accordion-4">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-content-4" id="acc-trigger-4">
+            <span>🔇 Brak automatycznych dźwięków</span>
+            <span class="arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="accordion-content" id="acc-content-4" role="region" aria-labelledby="acc-trigger-4">
+            <div class="accordion-content-inner">
+              <p>
+                Automatyczne odtwarzanie dźwięków i wideo jest jednym z najczęściej wskazywanych
+                źródeł dyskomfortu. Na tej stronie żadna treść nie uruchamia się bez Twojej zgody.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="accordion-5">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-content-5" id="acc-trigger-5">
+            <span>⌨️ Nawigacja klawiaturowa</span>
+            <span class="arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="accordion-content" id="acc-content-5" role="region" aria-labelledby="acc-trigger-5">
+            <div class="accordion-content-inner">
+              <p>
+                Każdy element interaktywny na stronie jest dostępny za pomocą klawiatury.
+                Widoczne obramowanie (focus ring) informuje, który element jest aktualnie
+                zaznaczony. Link „Przejdź do treści" pozwala pominąć nawigację.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="accordion-6">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-content-6" id="acc-trigger-6">
+            <span>📱 Responsywny design</span>
+            <span class="arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="accordion-content" id="acc-content-6" role="region" aria-labelledby="acc-trigger-6">
+            <div class="accordion-content-inner">
+              <p>
+                Strona dostosowuje się do każdego rozmiaru ekranu — od telefonu po monitor.
+                Użytkownik nie musi przewijać w poziomie ani powiększać widoku.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sekcja: Porady -->
+    <section class="content-section" id="porady" aria-labelledby="tips-heading">
+      <h2 id="tips-heading">Porady dla projektantów</h2>
+      <p>
+        Projektowanie przyjazne osobom w spektrum autyzmu pomaga wszystkim użytkownikom.
+        Oto kilka kluczowych wskazówek:
+      </p>
+
+      <ul class="feature-list" id="tips-list">
+        <li>
+          <span class="icon" aria-hidden="true">1️⃣</span>
+          <div>
+            <strong>Używaj prostego, jasnego języka.</strong>
+            Unikaj metafor, sarkazmu i niejednoznacznych sformułowań. Pisz krótkimi zdaniami.
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">2️⃣</span>
+          <div>
+            <strong>Zapewnij przewidywalną nawigację.</strong>
+            Menu powinno być w tym samym miejscu na każdej podstronie.
+            Linki powinny jasno mówić, dokąd prowadzą.
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">3️⃣</span>
+          <div>
+            <strong>Ogranicz liczbę bodźców.</strong>
+            Nie umieszczaj zbyt wielu elementów na jednej stronie.
+            Daj użytkownikowi przestrzeń do skupienia się.
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">4️⃣</span>
+          <div>
+            <strong>Nie wymuszaj interakcji.</strong>
+            Użytkownik powinien sam decydować, kiedy odtwarzać dźwięk, wideo lub rozwinąć sekcję.
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">5️⃣</span>
+          <div>
+            <strong>Stosuj czytelne fonty.</strong>
+            Wybieraj kroje pisma zaprojektowane z myślą o czytelności, np. Lexend, Atkinson Hyperlegible, Open Dyslexic.
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">6️⃣</span>
+          <div>
+            <strong>Testuj z prawdziwymi użytkownikami.</strong>
+            Najlepsze wskazówki dotyczące dostępności pochodzą od osób, które z niej korzystają.
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Sekcja: Kontakt -->
+    <section class="content-section" id="kontakt" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Napisz do nas</h2>
+      <p>
+        Masz pytanie lub uwagę? Chętnie pomożemy. Wypełnij formularz poniżej.
+      </p>
+
+      <form class="contact-form" id="contact-form" aria-label="Formularz kontaktowy" novalidate>
+        <div class="form-group">
+          <label for="name">Twoje imię</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="given-name"
+            placeholder="np. Jan"
+            required
+          >
+          <p class="helper-text">Podaj swoje imię, abyśmy wiedzieli, jak się do Ciebie zwracać.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Twój adres e-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            placeholder="np. jan@example.com"
+            required
+          >
+          <p class="helper-text">Na ten adres wyślemy odpowiedź.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Twoja wiadomość</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Napisz, w czym możemy pomóc..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn" id="submit-btn">
+          <span aria-hidden="true">📤</span>
+          Wyślij wiadomość
+        </button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Stopka -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p>
+        Spokojna Przestrzeń © 2026 ·
+        Zaprojektowana z myślą o dostępności ·
+        <a href="index.html">Wróć do porównania</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JavaScript: Accordion + Reading Progress -->
+  <script>
+    // Accordion — rozwijanie sekcji
+    document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const expanded = trigger.getAttribute('aria-expanded') === 'true';
+        const content = document.getElementById(trigger.getAttribute('aria-controls'));
+
+        // Zamknij inne
+        document.querySelectorAll('.accordion-trigger').forEach(other => {
+          if (other !== trigger) {
+            other.setAttribute('aria-expanded', 'false');
+            const otherContent = document.getElementById(other.getAttribute('aria-controls'));
+            if (otherContent) otherContent.style.maxHeight = null;
+          }
+        });
+
+        // Otwórz/zamknij klikniętą
+        trigger.setAttribute('aria-expanded', !expanded);
+        if (!expanded) {
+          content.style.maxHeight = content.scrollHeight + 'px';
+        } else {
+          content.style.maxHeight = null;
+        }
+      });
+    });
+
+    // Pasek postępu czytania
+    const progressBar = document.getElementById('readingProgress');
+    if (progressBar) {
+      window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        progressBar.style.width = progress + '%';
+      }, { passive: true });
+    }
+
+    // Formularz — walidacja z komunikatem
+    const form = document.getElementById('contact-form');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        if (name) {
+          alert('Dziękujemy, ' + name + '! Twoja wiadomość została wysłana (demo).');
+          form.reset();
+        } else {
+          alert('Proszę, wypełnij wymagane pola.');
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

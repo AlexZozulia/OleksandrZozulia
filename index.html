@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Porównanie dwóch stron internetowych — jednej przyjaznej osobom w spektrum autyzmu i drugiej celowo łamiącej zasady dostępności. Omówienie zasad UX i accessibility.">
+  <title>Dostępność w projektowaniu — Porównanie dwóch stron</title>
+  <link rel="stylesheet" href="style-index.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="index-header" role="banner" id="top">
+    <div class="index-header-inner">
+      <a href="index.html" class="index-logo" id="index-logo" aria-label="Strona główna projektu">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>Dostępność UX</span>
+      </a>
+      <nav class="index-nav" aria-label="Nawigacja główna" id="index-nav">
+        <a href="#porownanie">Porównanie</a>
+        <a href="#zasady">Zasady</a>
+        <a href="#wyjasnienie">Wyjaśnienie</a>
+        <a href="dobra.html">✅ Dobra strona</a>
+        <a href="zla.html">❌ Zła strona</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section" id="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="gradient-orb"></div>
+      <div class="gradient-orb"></div>
+      <div class="gradient-orb"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span aria-hidden="true">🎓</span>
+        Projekt edukacyjny
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        Projektowanie przyjazne autyzmowi vs. chaos sensoryczny
+      </h1>
+      <p class="hero-subtitle">
+        Zobacz, jak ogromną różnicę robi dobre projektowanie.
+        Porównaj dwie wersje tej samej strony — jedną zaprojektowaną z myślą o użytkownikach
+        w spektrum autyzmu i drugą, która celowo łamie wszystkie zasady dostępności.
+      </p>
+      <div class="hero-actions">
+        <a href="dobra.html" class="btn-primary btn-good" id="btn-hero-good">
+          <span aria-hidden="true">✅</span>
+          Otwórz dobrą stronę
+        </a>
+        <a href="zla.html" class="btn-primary btn-bad" id="btn-hero-bad">
+          <span aria-hidden="true">❌</span>
+          Otwórz złą stronę
+        </a>
+        <a href="#zasady" class="btn-primary btn-outline-light" id="btn-hero-learn">
+          <span aria-hidden="true">📖</span>
+          Przeczytaj omówienie
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statystyki -->
+  <section class="section" id="porownanie" aria-labelledby="comparison-title">
+    <div class="section-inner">
+
+      <div class="section-header">
+        <div class="section-label label-blue">
+          <span aria-hidden="true">📊</span> Porównanie
+        </div>
+        <h2 class="section-title" id="comparison-title">Dwa skrajnie różne podejścia</h2>
+        <p class="section-desc">
+          Jedna strona pomaga użytkownikowi się skupić. Druga robi wszystko, żeby go przytłoczyć.
+        </p>
+      </div>
+
+      <!-- Statystyki podsumowujące -->
+      <div class="stats-row" role="list" aria-label="Statystyki porównawcze">
+        <div class="stat-card" role="listitem">
+          <div class="stat-number good">12+</div>
+          <div class="stat-label">Zasad zastosowanych<br>w dobrej stronie</div>
+        </div>
+        <div class="stat-card" role="listitem">
+          <div class="stat-number bad">15+</div>
+          <div class="stat-label">Zasad złamanych<br>w złej stronie</div>
+        </div>
+        <div class="stat-card" role="listitem">
+          <div class="stat-number good">WCAG AA</div>
+          <div class="stat-label">Poziom dostępności<br>dobrej strony</div>
+        </div>
+        <div class="stat-card" role="listitem">
+          <div class="stat-number bad">0</div>
+          <div class="stat-label">Spełnionych kryteriów<br>w złej stronie</div>
+        </div>
+      </div>
+
+      <!-- Karty porównawcze -->
+      <div class="comparison-grid">
+        <div class="compare-card card-good">
+          <div class="card-glow"></div>
+          <div class="card-icon" aria-hidden="true">🌿</div>
+          <h3>Spokojna Przestrzeń</h3>
+          <p class="card-desc">
+            Strona zaprojektowana zgodnie z zasadami projektowania przyjaznego osobom w spektrum autyzmu.
+            Spokojne kolory, czytelny układ, prosty język, przewidywalna nawigacja,
+            brak migających elementów i dźwięków.
+          </p>
+          <a href="dobra.html" class="card-link" id="link-good-page">
+            Otwórz stronę <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="compare-card card-bad">
+          <div class="card-glow"></div>
+          <div class="card-icon" aria-hidden="true">💥</div>
+          <h3>Chaos sensoryczny</h3>
+          <p class="card-desc">
+            Strona celowo łamiąca jak najwięcej zasad dostępności. Jaskrawe kolory,
+            migające animacje, chaotyczny układ, nieczytelne fonty, nagłe dźwięki,
+            wyskakujące okna i brak logicznej struktury.
+          </p>
+          <a href="zla.html" class="card-link" id="link-bad-page">
+            Otwórz stronę <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Tabela zasad -->
+  <section class="section principles-section" id="zasady" aria-labelledby="principles-title">
+    <div class="section-inner">
+
+      <div class="section-header">
+        <div class="section-label label-blue">
+          <span aria-hidden="true">📋</span> Analiza zasad
+        </div>
+        <h2 class="section-title" id="principles-title">Zastosowane i złamane zasady</h2>
+        <p class="section-desc">
+          Szczegółowe porównanie obu stron pod kątem konkretnych zasad projektowania
+          przyjaznego osobom w spektrum autyzmu.
+        </p>
+      </div>
+
+      <table class="principles-table" id="principles-table" aria-label="Porównanie zasad projektowania">
+        <thead>
+          <tr>
+            <th>Aspekt</th>
+            <th>✅ Dobra strona</th>
+            <th>❌ Zła strona</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="aspect">🎨 Kolorystyka</td>
+            <td class="good-cell">Stonowane, ciepłe kolory (beże, przygaszone zielenie). Kontrast WCAG AA (min. 4.5:1). Komfort wizualny.</td>
+            <td class="bad-cell">Neonowe, jaskrawe barwy (magenta, limonka, cyan). Migające tła. Ekstremalny dyskomfort sensoryczny.</td>
+          </tr>
+          <tr>
+            <td class="aspect">📝 Typografia</td>
+            <td class="good-cell">Fonty Lexend i Atkinson Hyperlegible — zaprojektowane z myślą o czytelności. 18px bazowy, interlinia 1.8, max 65 znaków w linii.</td>
+            <td class="bad-cell">Fantazyjne, dekoracyjne fonty (Rubik Glitch, Bungee Shade, Creepster). Mały rozmiar (11px), interlinia 1.0, tekst się rozciąga i kurczy.</td>
+          </tr>
+          <tr>
+            <td class="aspect">📐 Układ strony</td>
+            <td class="good-cell">Logiczna hierarchia, jedna kolumna, duże odstępy, oddychający layout. Czytelna struktura nagłówków (H1→H2→H3).</td>
+            <td class="bad-cell">Trzy kolumny CSS, elementy nachodzą na siebie, brak logicznej kolejności. Nagłówki H3 po H3 bez H2.</td>
+          </tr>
+          <tr>
+            <td class="aspect">🧭 Nawigacja</td>
+            <td class="good-cell">Menu stałe, z jasnymi etykietami. Skip link. Breadcrumbs. Spis treści. Widoczny focus ring.</td>
+            <td class="bad-cell">Linki bez sensu („???KLIKNIJ???", „LINK 42"). Brak skip-linka. Linki prowadzą donikąd. Focus niewidoczny.</td>
+          </tr>
+          <tr>
+            <td class="aspect">🚫 Animacje</td>
+            <td class="good-cell">Brak migania. Łagodne przejścia. Respektowanie prefers-reduced-motion. Kontrola użytkownika nad ruchem.</td>
+            <td class="bad-cell">Miganie (0.3–0.5s), trzęsienie strony, obracanie nagłówków, skakanie kart. Ignorowanie prefers-reduced-motion.</td>
+          </tr>
+          <tr>
+            <td class="aspect">🔇 Dźwięki</td>
+            <td class="good-cell">Brak automatycznych dźwięków. Użytkownik decyduje, kiedy odtwarzać multimedia.</td>
+            <td class="bad-cell">Automatyczne generowanie dźwięków przez Web Audio API. Losowo zmieniająca się częstotliwość.</td>
+          </tr>
+          <tr>
+            <td class="aspect">📱 Responsywność</td>
+            <td class="good-cell">Pełna adaptacja do każdego ekranu (mobile, tablet, desktop). Brak poziomego scrollowania.</td>
+            <td class="bad-cell">min-width: 2000px — wymusza scroll poziomy. Brak meta viewport. Całkowicie nieużyteczna na mobile.</td>
+          </tr>
+          <tr>
+            <td class="aspect">♿ ARIA i semantyka</td>
+            <td class="good-cell">Semantyczny HTML5 (header, main, nav, footer). role, aria-label, aria-expanded, aria-controls, aria-current.</td>
+            <td class="bad-cell">Brak semantycznych tagów. Div zamiast main. Brak ról ARIA. Niepoprawne aria-hidden="false".</td>
+          </tr>
+          <tr>
+            <td class="aspect">📋 Formularze</td>
+            <td class="good-cell">Powiązane label + input (for/id). Placeholdery. Tekst pomocniczy. Autocomplete. Widoczny focus.</td>
+            <td class="bad-cell">Etykiety ukryte (display:none). Tekst niewidoczny (kolor = tło). Brak powiązań label-input. Kursor „not-allowed".</td>
+          </tr>
+          <tr>
+            <td class="aspect">💬 Język</td>
+            <td class="good-cell">Prosty, jasny język. Krótkie zdania. Brak żargonu. Opis celu każdego elementu.</td>
+            <td class="bad-cell">CAPS LOCK. Spamowy ton. Brak sensu w treści. Wykrzykniki i emoji zamiast informacji.</td>
+          </tr>
+          <tr>
+            <td class="aspect">🪟 Popupy</td>
+            <td class="good-cell">Brak wyskakujących okien. Użytkownik kontroluje wszystkie interakcje.</td>
+            <td class="bad-cell">Automatyczny popup przy wejściu. Alerty JavaScript. Przycisk zamknięcia celowo niewidoczny (opacity: 0.1, font-size: 8px).</td>
+          </tr>
+          <tr>
+            <td class="aspect">🌙 Tryb ciemny</td>
+            <td class="good-cell">Automatyczny tryb ciemny (prefers-color-scheme). Stonowane kolory w ciemnej wersji.</td>
+            <td class="bad-cell">Brak trybu ciemnego. Jaskrawe kolory niezależnie od preferencji systemu.</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </section>
+
+  <!-- Wyjaśnienie -->
+  <section class="section" id="wyjasnienie" aria-labelledby="explanation-title">
+    <div class="section-inner">
+
+      <div class="section-header">
+        <div class="section-label label-blue">
+          <span aria-hidden="true">🧠</span> Wyjaśnienie
+        </div>
+        <h2 class="section-title" id="explanation-title">Dlaczego to ma znaczenie?</h2>
+        <p class="section-desc">
+          Jak konkretne decyzje projektowe wpływają na komfort, dostępność i użyteczność
+          strony dla osób w spektrum autyzmu — i nie tylko.
+        </p>
+      </div>
+
+      <div class="explanation-grid">
+
+        <div class="explanation-card" id="exp-sensory">
+          <div class="exp-icon" aria-hidden="true">🧠</div>
+          <h3>Przetwarzanie sensoryczne</h3>
+          <p>
+            Osoby w spektrum autyzmu mogą doświadczać nadwrażliwości sensorycznej. Jaskrawe kolory,
+            migające animacje i nagłe dźwięki mogą powodować przeciążenie sensoryczne (sensory overload),
+            prowadząc do stresu, lęku, a w skrajnych przypadkach — do kryzysu (meltdown).
+            Dobra strona minimalizuje bodźce, zła — celowo je maksymalizuje.
+          </p>
+        </div>
+
+        <div class="explanation-card" id="exp-predictability">
+          <div class="exp-icon" aria-hidden="true">🔄</div>
+          <h3>Przewidywalność i rutyna</h3>
+          <p>
+            Dla wielu osób w spektrum autyzmu przewidywalność jest kluczowa.
+            Stała nawigacja, logiczny układ i konsekwentne wzorce interakcji budują poczucie bezpieczeństwa.
+            Chaotyczny układ, losowe alerty i nieprzewidywalne animacje burzą to poczucie kontroli.
+          </p>
+        </div>
+
+        <div class="explanation-card" id="exp-language">
+          <div class="exp-icon" aria-hidden="true">💬</div>
+          <h3>Jasność komunikacji</h3>
+          <p>
+            Prosty, dosłowny język jest łatwiejszy do przetworzenia niż metafory czy sarkazm.
+            Dobrze etykietowane formularze i jasne instrukcje zmniejszają obciążenie poznawcze.
+            CAPS LOCK, spamowy ton i brak sensu w tekście zwiększają frustrację.
+          </p>
+        </div>
+
+        <div class="explanation-card" id="exp-control">
+          <div class="exp-icon" aria-hidden="true">🎮</div>
+          <h3>Kontrola użytkownika</h3>
+          <p>
+            Użytkownik powinien decydować o tempie interakcji — kiedy odtwarzać multimedia,
+            rozwijać sekcje czy wypełniać formularz. Autoplay, wyskakujące okna i zablokowane
+            menu kontekstowe odbierają tę kontrolę, co jest szczególnie stresujące dla osób
+            potrzebujących poczucia sprawczości.
+          </p>
+        </div>
+
+        <div class="explanation-card" id="exp-focus">
+          <div class="exp-icon" aria-hidden="true">🎯</div>
+          <h3>Możliwość skupienia</h3>
+          <p>
+            Ograniczona szerokość tekstu (65 znaków), duże odstępy i brak rozpraszaczy
+            pomagają skoncentrować się na treści. Wielokolumnowy układ z nachodzącymi elementami,
+            latającymi emoji i ciągle zmieniającymi się kolorami uniemożliwia jakiekolwiek skupienie.
+          </p>
+        </div>
+
+        <div class="explanation-card" id="exp-universal">
+          <div class="exp-icon" aria-hidden="true">🌍</div>
+          <h3>Projektowanie uniwersalne</h3>
+          <p>
+            Zasady projektowania przyjaznego autyzmowi pomagają WSZYSTKIM użytkownikom.
+            Czytelne fonty, spokojne kolory i przewidywalna nawigacja to dobre praktyki UX,
+            z których korzysta każdy — niezależnie od tego, czy jest w spektrum, czy nie.
+            Dostępność to nie „dodatek" — to fundament dobrego designu.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="index-footer" role="contentinfo">
+    <p>
+      Projekt edukacyjny © 2026 · Porównanie zasad projektowania przyjaznego osobom w spektrum autyzmu ·
+      <a href="dobra.html">Dobra strona</a> · <a href="zla.html">Zła strona</a>
+    </p>
+  </footer>
+
+</body>
+</html>
